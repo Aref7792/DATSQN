@@ -2,6 +2,8 @@
 # 🧠 DATSQN  
 ## Improving Performance of Spike-based Deep Q-Learning using Ternary Neurons
 
+Published at the International Conference on Neuromorphic Systems (ICONS) 2026. Paper: [doi:10.1145/3822454.3822462](https://doi.org/10.1145/3822454.3822462) | [arXiv:2506.03392](https://arxiv.org/abs/2506.03392)
+
 This repository evaluates the performance of **Spiking Neural Networks (SNNs)** for **Q-learning** using:
 
 - **Binary spiking neurons** (DSQN)  
@@ -102,4 +104,16 @@ tensorboard --logdir logs/
 └── logs/                  # TensorBoard logs
 ```
 
+---
 
+## Citation
+
+```bibtex
+@inproceedings{ghoreishee2026ternary,
+  title  = {Improving Performance of Spike-based Deep Q-Learning using Ternary Neurons},
+  author = {Ghoreishee, Aref and Mishra, Abhishek and Walsh, John and Das, Anup and Kandasamy, Nagarajan},
+  booktitle = {International Conference on Neuromorphic Systems (ICONS)},
+  doi    = {10.1145/3822454.3822462},
+  year   = {2026}
+}
+```
